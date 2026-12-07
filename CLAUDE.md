@@ -1,3 +1,5 @@
+@CLAUDE.shared.md
+
 # CLAUDE.md — ספירת העומר (Omer Counter PWA)
 
 הקשר לפיתוח המשך ב־Claude Code. הפרויקט התחיל בצ'אט ב־claude.ai והועבר לכאן.
